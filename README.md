@@ -1,6 +1,10 @@
 # Side A
 
-Side A is a personal music player and MP3 converter for **64-bit Windows**. Version **0.9.0** combines a local library, playlists, recording search, and batch conversion in a C# desktop app built with WPF.
+Side A is an open-source music player and MP3 converter for **64-bit Windows**. It combines a local library, playlists, recording search, and batch conversion in a C# desktop app built with WPF.
+
+**[Download Side A 0.9.0 for Windows](https://github.com/gashern/Side-A/releases/download/v0.9.0/Side-A-0.9.0-Windows.zip)** · [Release notes and checksum](https://github.com/gashern/Side-A/releases/tag/v0.9.0) · [GPL-3.0-only](LICENSE)
+
+Extract the entire ZIP and open `Side A.exe`. Keep the DLLs and the `Tools` folder beside it. The portable build is unsigned and requires .NET Framework 4.8 and the Microsoft Edge WebView2 Runtime.
 
 ## Start with your library
 
@@ -47,3 +51,9 @@ Use fresh test folder names on subsequent runs. These checks use generated tones
 - Side A stores library paths, playlists, preferences, Auto list progress, and history in `%LOCALAPPDATA%\Side A\Library.xml`. Back it up with the app closed. Playlists reference files on disk, so back up your media separately.
 - Online lookups can send search terms or recording IDs to YouTube, MusicBrainz, or Apple's iTunes Search API. Offline search uses cached results and your library.
 - The app uses Windows codecs for local conversion and separate yt-dlp, FFmpeg, and FFprobe executables for online transfers. See the [media tool notices](work/src/Tools.txt) and [build script](work/src/Build.ps1) for versions and dependencies.
+
+## License
+
+Side A is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). You may use, modify, and redistribute Side A under those terms. If you distribute a modified version, keep it under GPLv3. If you distribute binaries, make the corresponding source available as the license requires.
+
+Third-party components retain their own licenses. The Windows ZIP includes the WebView2 license and notices alongside the app and the [media tool notices](work/src/Tools.txt) in the `Tools` folder.
