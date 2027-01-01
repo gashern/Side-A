@@ -1,0 +1,301 @@
+SIDE A    /    0.9.0    /    Windows x64 personal test build
+
+Extract the Windows ZIP and open Side A.exe. Keep the Tools folder and
+the WebView2 DLLs beside the app. This build is unsigned. It uses the
+Windows desktop .NET Framework and the installed Edge WebView2 runtime.
+
+RIGHT-CLICK A LIBRARY SONG
+
+Right-click anywhere on a local song's row. These actions apply to the
+song you clicked, even if you have checked other songs.
+
+  Play next puts it immediately after the current song. This works with
+  Shuffle and takes priority over Repeat One for the next change only.
+
+  Add to queue places it at the end of the playing order. Open Queue to
+  see the result. Both commands move an existing entry to avoid duplicates.
+  When playback is stopped, the first song waits for you to press Resume.
+
+  Add to playlist saves it to the list you choose. A check mark means
+  the song is already there. Choose New playlist to create another one.
+
+The current song continues playing or stays paused. You can add the
+current song to playlists. Its two queue commands are disabled.
+
+PLAYLISTS
+
+Open Library and choose Playlists on the right. Check the files you want
+and click New playlist. For another list, click the plus button beside
+the current name. You can also make an empty playlist. Use the playlist
+name to switch lists and the three-dot menu to rename or delete a list.
+
+Choose Add selected to append checked songs in Library order. To place
+a song at a specific position, drag its title from Library into the list.
+Drag a song within a playlist to change its position. An orange line
+marks where it will land. Changes save automatically. Click the X on a
+row to remove it from that playlist. Duplicate file paths are skipped.
+
+Click Play on the playlist, or click a song there to start from it.
+Turn Shuffle off to hear the saved order. Missing files stay listed and
+are skipped during playback. Playlists refer to local files on this PC.
+Removing a song or deleting a playlist leaves your media files intact.
+
+While listening, click Queue to view and drag songs into a new order.
+The current song keeps playing from the same position. Save as playlist
+captures the entire displayed order, including earlier songs and any
+shuffled or manually moved tracks. This creates a separate playlist.
+Editing playlists leaves the playing queue alone. If shuffle is on,
+turning it off restores the unshuffled order, including queued songs.
+
+MUSIC PLAYER
+
+In Library, click Play all or the play icon on a file. The queue follows
+the displayed order, including your search and version filters. Collapsed
+groups, missing files and saved web links are skipped. Select Shuffle
+beside Play all to start in random order. For a particular starting song,
+click its play button. History plays completed local exports in its own
+displayed order.
+
+Side A automatically advances when a song ends. Use Previous and Next
+to move through the queue. Changing songs while paused stays paused.
+Click Queue to see the playing order. Select a song there to play it now.
+Changing the Library search leaves your current queue alone. Start a new
+song from Library or use Play all to rebuild the queue from that view.
+
+Shuffle creates a random order without duplicates. If you turn it on
+during playback, the current song stays first. Turning it off restores
+the unshuffled order and keeps the current song. Repeat cycles through
+Off, All and One. Off stops after the last song. All loops the queue.
+One repeats the current song until you change it or select another mode.
+
+Click or drag the progress bar to seek. Pause keeps your place. Stop
+clears playback. Volume and mute apply to Side A's local player only.
+Shuffle, repeat, volume and mute are saved on this PC. Opening Side A
+does not start music. Search tabs keep the player available. Opening
+the YouTube viewer, previewing a video, opening Auto list or starting
+a transfer or export stops local playback.
+
+AUTOMATIC DOWNLOADS IN COMBINED
+
+For one search, enter the artist and song and click Download top. If you
+already have results, this saves the first visible row even when you have
+selected a different one. Search and Enter still let you preview results.
+Use Download MP3 to save the row you selected.
+
+For a list, set the filters, sort, Studio first, quality and folder in
+Combined. Select Auto list or press Ctrl+L. Paste several lines directly
+into Combined to open them as a draft. You can also load a UTF-8 .txt file.
+
+1. Enter one search or one YouTube video link per line. Blank lines are
+   ignored. An artist and song title together usually give better results.
+   Paste appends lines. Load .txt replaces the draft. Save list writes it
+   to a text file you choose.
+2. Click Start downloads. Side A works in order, automatically saving the
+   first visible match for each search. A direct link picks that exact
+   video regardless of version filters. Use only with permission to save
+   the video and its audio. YouTube playlists are unsupported.
+3. Repeated searches and duplicate videos are skipped. Side A also skips
+   videos whose MP3s are still in your library and on disk, unless you
+   uncheck that option. A missing, fully filtered or unavailable match
+   is marked Failed. The queue moves to the next line.
+4. Stop, Esc or closing Auto list interrupts the active download and saves
+   the queue on this PC. You can then close Side A. Finished files stay in
+   your folder. Side A also remembers drafts when you close the editor.
+5. When you reopen Side A, click the Auto list shortcut at the bottom or
+   use Combined > Auto list. Click Resume to continue. Nothing downloads
+   on startup. An interrupted transfer restarts the same video from the
+   beginning. Searches that have not started use your current settings.
+6. Retry failed runs only failed entries. Save remaining writes waiting
+   and failed entries to a text file. Edit list returns to the full draft
+   and resets progress. Use New list, or Edit list and Clear, to discard
+   the saved queue. Your MP3s and History remain intact.
+
+Version filters rely on title and metadata clues. The top result can be a
+different recording than you expect. Use a direct link for an exact match.
+List searches use the same title search and saved results as Combined.
+Each online search sends the individual query to YouTube. Side A does
+not send the list file to a service.
+
+COMBINED   /   PREVIEW AND CHOOSE A RECORDING
+
+The original YouTube and Song search tabs remain available. Normal launches
+still open YouTube. Select Combined for the side-by-side layout.
+
+1. Enter an artist and song, then press Enter or Search. Paste link loads
+   one video from the clipboard. You can also paste into the field and
+   press Enter. A direct link stays selectable regardless of version filters.
+2. Select a result on the left. Turn off checked categories to hide them.
+   Choose a sort order under Best match. Studio first can be turned off.
+   Dates are available only when supplied. Version labels are estimates.
+3. Click the play button on the right to open the embedded YouTube player.
+   You may need to press Play in the player itself. Some videos restrict
+   embedding. The arrow next to Edit tags opens the video in a browser.
+4. Edit tags changes the pending MP3 for that video. Choose Find tags in
+   the editor to look up alternative recording details. Select one, check
+   the fields and choose Apply tags. Pending edits last for this session.
+5. Choose the quality and save folder, then Download MP3 or Ctrl+Enter.
+   Only download videos and audio you are authorized to save this way.
+   The preview closes during transfer. Results remain available afterward.
+   The progress button can cancel the transfer. Finished files appear in
+   Library and History. The folder icon opens the destination.
+
+Online search in Combined returns public YouTube videos. Source controls
+where Find tags looks for metadata. Auto tries MusicBrainz and falls back
+to iTunes. MusicBrainz and iTunes can also be selected directly. YouTube
+titles uses video details with manual edits. Offline lists previously
+saved video results and library links without fetching thumbnails.
+Playing or downloading a selected video still requires internet access.
+Search titles, public thumbnails and preview requests go to YouTube.
+Find tags sends the editable title and artist to the selected catalog.
+Combined has its own source, order and Studio first settings. The version
+filters, bitrate and save folder are shared with the existing tabs.
+
+SAVE ONE VIDEO AS AN MP3
+
+1. Open the YouTube tab. Paste a single video URL into the field or click
+   Paste link. You can also search and open a video in the viewer.
+2. Choose 128, 192, 256 or 320 kbps and check the Save MP3 to folder.
+   Change selects another local folder. The folder icon opens it.
+3. Click Download MP3 or press Ctrl+Enter. Enter by itself previews a
+   pasted link or searches for text. The viewer closes during the transfer.
+4. Find the finished file in Library and History. Use the play button to
+   preview the MP3. Side A remembers the destination and bitrate.
+
+Use only with permission to download through this method and convert the
+video and its audio. Public visibility alone does not establish permission.
+YouTube's terms apply   https://www.youtube.com/static?template=terms
+
+This build supports single watch, short, youtu.be, music.youtube.com and
+embed video links. It strips playlist and tracking parameters and downloads
+only the selected video. Live streams and upcoming events are skipped.
+No account credentials, browser cookies or third-party plug-ins are used.
+Private, protected or otherwise restricted media may be unavailable.
+Availability can change with YouTube and the installed tool versions.
+
+The bundled yt-dlp requests the best accessible audio or a combined source
+if necessary. FFmpeg encodes MP3 and FFprobe checks the resulting audio
+before Side A moves it to the chosen folder. Temporary media is staged in
+that folder while the job runs. Keep enough free space for the original and
+the MP3. Cancel stops the active job. Existing files are never overwritten.
+
+If Studio is required for your own private upload, choose Open Studio and
+use its Download option. Import the exported MP4, or click Watch Downloads
+first. It can offer to convert a new MP4 for five minutes after you enable
+it. The downloaded file must be in the Windows Downloads folder. You can
+also import your own authorized Google Takeout exports.
+
+FIND AND FILTER VIDEOS
+
+On YouTube, type an artist and title, then click Sort titles. Side A
+retrieves up to 30 public video titles, channels and available durations.
+Choose a result and select Use this video. Review the link and tags
+before you click Download MP3. Search alone never downloads audio.
+
+Open Song search to choose a source. Enter a song and artist separately
+or use Artist - Title. Press Enter or choose Find recordings. Selecting a
+different source repeats the most recent submitted search if the fields
+are unchanged.
+
+Auto tries MusicBrainz first. If it is busy, slow or returns no matches,
+Side A checks your saved results and the US iTunes catalog. MusicBrainz
+retries temporary errors in the background after 10, 30 and 90 seconds,
+or longer when the service requests it. Filter, sort or select a result
+while waiting. Stop retries keeps the current results. Changing the query,
+switching sources or leaving the tab cancels outstanding requests.
+
+iTunes searches Apple's US catalog directly for up to 50 songs. Available
+details include title, artist, release, date, track number and duration.
+MusicBrainz recording IDs are added only when a known ID is available.
+
+YouTube titles works like Sort titles. Compare videos on a catalog entry
+runs this search with the selected recording's tags. Choose Use this video
+to carry them to a link. Clear selected tags removes the proposed match.
+Find on YouTube opens the standard viewer instead. The viewer uses search
+keywords for versions. YouTube controls the results in that viewer.
+
+Offline searches your library and recent saved results on this PC.
+Use part of a title or artist, repeat a previous search, or leave both
+fields blank and click Find recordings to browse everything saved.
+Online actions such as Compare videos still require a connection.
+
+Studio appears first. Turn off a checked category to hide its recordings.
+A live cover is hidden by either Live or Covers. Side A remembers your
+source, filters and sort order. Click the sort control to cycle through
+best match, oldest, newest, shortest, longest, title and artist. Date
+sorts need dates from the source. Sorts apply within each version group.
+
+Version labels use available performance credits, release information and
+clues in titles. Likely studio is an estimate. Missing clues can leave a
+recording unclassified or a cover undetected. Check the selected video.
+MusicBrainz results arrive in pages of 30. Use Load more recordings for
+another page or Check version credits to inspect another recording.
+
+MATCH TAGS
+
+For a pasted video, click Match tags. Side A checks for a saved title or
+requests the public title from YouTube when online. Edit the title and
+artist, choose Auto or iTunes, and click Find recordings. Pick a result
+and edition, then Use tags for this video. Review the strip above the
+viewer. Clear tags removes the selection. Changing links clears the match.
+Download MP3 works independently of the recording catalogs.
+
+To match an existing entry, use the music note in Library or Match tags
+right after a download. Apply to library updates Side A and future exports.
+Save tagged MP3 copy creates a separate file with the same audio bytes
+and a new ID3v2.3 header. Other metadata and artwork may be omitted in
+the copy. The original remains untouched. Side A writes title, artist,
+album, year, track number and available MusicBrainz recording, first
+artist and release IDs. Use the pencil to edit library details.
+
+Save link lets you set a title, artist, album and category before a download.
+Choose Get MP3 on that bookmark and then Download MP3. The file takes its
+place in Library after verification. Direct downloads use the available
+title and artist or uploader. Some videos lack metadata. Use the pencil
+to adjust the library entry for future exports. The original file name
+option uses the title for a new download.
+
+LOCAL MEDIA
+
+Drop local audio or video files into Library or use Add folder. Choose
+MP3 export on the right, then Export MP3 for a selection. Local conversion uses the Windows encoder.
+Supported inputs depend on the available codecs. MP4, MOV, M4A, WAV, FLAC
+and MP3 were tested. Both workflows create 44.1 kHz stereo audio. A higher
+bitrate cannot restore details missing from the original. Removing a
+library entry or clearing history leaves your media on disk.
+
+Press F1 and choose Load test tones to try the filters and local export
+without a network connection. This generates seven short test signals.
+
+SHORTCUTS AND PRIVACY
+
+Ctrl+O  Add files      Ctrl+F  Focus search      F1  Quick help
+Ctrl+Enter  Download the active video or export the Library selection
+Ctrl+Left / Ctrl+Right  Previous / Next      Ctrl+Space  Pause or resume
+Alt+Up / Alt+Down  Move a focused song in a playlist or the current queue
+Delete  Remove the focused playlist entry     Esc  Cancel a drag
+Playback shortcuts work outside text fields. Media keys are supported
+while the app has focus. Use the arrow keys on the progress bar to seek.
+
+Auto sends your search text to MusicBrainz and can also send it to
+Apple's iTunes Search API. MusicBrainz receives catalog IDs for credit
+checks. iTunes mode sends search terms to Apple directly. YouTube titles
+sends your query to YouTube. Match tags may request the public title of
+one video from YouTube. No media files are uploaded. Side A does not
+retrieve artwork, music previews or audio during metadata searches.
+
+%LOCALAPPDATA%\Side A\Catalog cache holds up to 80 MusicBrainz responses
+and a Titles subfolder with up to 80 iTunes and YouTube metadata sets.
+Side A reuses recent catalog results for two days and YouTube search
+results for 30 minutes. Offline mode can read older entries until replaced
+or cleared. To clear metadata, close Side A and remove the Catalog cache
+folder. Leave Library.xml in place to preserve your library and settings.
+MusicBrainz information and data licenses   https://musicbrainz.org/doc/About/Data_License
+
+Side A keeps preferences, media paths, saved URLs, playlists, the latest
+Auto list or draft, per-line progress and up to 150 export records in
+%LOCALAPPDATA%\Side A\Library.xml. The same folder holds local
+test tones and the WebView2 profile. YouTube search, playback and downloads
+require internet access. The private viewer closes when switching tabs.
+Browser and Open Studio open the default browser. Close Side A before
+moving its files. See Tools\Tools.txt and the WebView2 notices for third-
+party information.

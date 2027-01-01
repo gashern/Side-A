@@ -1,0 +1,138 @@
+Side A 0.9.0 source and checks
+
+Extract the source ZIP so it creates work\src and work\qa. Run commands
+from the directory above work. The app targets x64 Windows with .NET
+Framework 4.8, Windows 10/11 SDK metadata, and Edge WebView2 Runtime.
+
+Build with PowerShell
+
+    .\work\src\Build.ps1
+
+The output is work\bin\Side A.exe with the WebView2 support files and
+Tools folder. The builder obtains Microsoft's WebView2 SDK 1.0.4402.50
+from NuGet and release archives for yt-dlp 2026.12.12 and FFmpeg 9.1.
+The scripts verify package checksums and Microsoft DLL signatures. Cached
+files live under work\websdk and work\vendor02. No system-wide package
+installation is performed. Copy work\Quick start.txt beside the application.
+
+Code map
+
+  App.cs              Main window, import and navigation
+  CombinedView.cs     Third search tab, version filters and MP3 controls
+  CombinedSearch.cs   Video list, selection and offline search
+  AutoQueue.cs        Automatic matching, duplicate checks and transfers
+  AutoList.cs         List editor, progress, stop, resume and retry
+  AutoResume.cs       Saved queue, restoration and footer shortcut
+  Playback.cs         Local media sessions, pause, resume and seeking
+  PlayQueue.cs        Filtered playback order, shuffle, repeat and navigation
+  PlayerControls.cs   Transport, volume and the queue popup
+  Playlists.cs        Library playlist management, playback and queue saving
+  SongMenu.cs         Library context menu, queue actions and playlist shortcuts
+  SongOrder.cs        Shared drop targets, drag feedback and keyboard moves
+  CombinedPlayer.cs   Public thumbnails and private WebView2 player
+  CombinedTags.cs     Editable per-video metadata and release picker
+  Landscape.png       Original placeholder artwork from the design mock-up
+  DownloadPanel.cs    Single-link operation and progress
+  Download.cs         yt-dlp, FFmpeg and FFprobe pipeline
+  ToolProcess.cs      Quoting, pipe handling, job lifetime and cancellation
+  YouTube.cs          WebView2 viewer, saved links and optional MP4 watch
+  VideoTitle.cs       Optional public YouTube title for Match tags
+  MusicBrainz.cs      Metadata client, credits, response cache and ranking
+  SearchSources.cs    iTunes, public YouTube titles and offline search
+  CatalogSearch.cs    Background retries, source selection and combining results
+  CatalogPanel.cs     Search, filters, sorting and selection
+  CatalogActions.cs   Release choice, library updates and tagged copies
+  Library.cs          Settings, categories, URL handling and test signals
+  Convert.cs          Windows encoding, ID3 writing and safe final names
+  Tracks.cs           Library, editor, help and preview
+  ExportPanel.cs      Local export controls, batch queue and history
+  Art.cs, Theme.xaml  Artwork and control templates
+  BundleTools.ps1     Versioned tool download, checks and packaging
+
+Use fresh scratch folders for each test. Test helpers are not needed to
+run the app and should stay out of the Windows package.
+
+    .\work\src\Build.ps1 -Check
+    .\work\bin\Check.exe work\qa\core01 work\qa\short.mp4 work\qa\audio.m4a
+    .\work\qa\Run.ps1 -Name ui01
+    .\work\qa\CombinedTest.ps1 -Name combined01
+    .\work\qa\AutoTest.ps1 -Name queue01
+    .\work\qa\PlaybackTest.ps1 -Name player01
+    .\work\qa\PlayerQueueTest.ps1 -Name listening01
+    .\work\qa\PlaylistTest.ps1 -Name playlists01
+    .\work\qa\SongMenuTest.ps1 -Name songmenu01
+    .\work\qa\CombinedTest.ps1 -Name combined02 -Live
+    .\work\qa\CatalogTest.ps1 -Name catalog01
+    .\work\qa\CatalogTest.ps1 -Name catalog02 -Live
+    .\work\qa\SourcesTest.ps1 -Name outage01
+    .\work\qa\SourcesTest.ps1 -Name sources01 -Live
+    .\work\qa\DownloadCheck.ps1 -Name tools01
+    .\work\qa\LocalTransfer.ps1 -Name click01
+
+SongMenuTest uses generated silent audio and a separate Library. It
+checks the routed context menu on song titles, reordering while playing
+or paused, Shuffle, Repeat One, the idle queue, missing files, playlist
+membership and saved order. It also checks continuity of the player
+instance and playback position.
+
+PlaylistTest runs with an isolated library and generated silent MP3s.
+It checks creating, naming, adding, removing, switching, saving the
+shuffled queue, preservation of playback position and restoration after
+restart. The drag checks use WPF pointer capture, simulated coordinates
+on rendered rows, the actual insertion marker and the drop handler.
+
+PlayerQueueTest generates silent local MP3s with bundled FFmpeg. It
+exercises natural track ends, Previous and Next, filtered playback,
+shuffle and repeat modes, switching tabs, opening and selecting queue
+entries, handling missing or broken files, and preference persistence.
+The --library startup switch opens the Library for that session only.
+
+AutoTest exercises the editor, multiline paste, selection, filtering,
+invalid entries, drafts and queue restoration after restarting the main
+window with an isolated library. PlaybackTest uses a muted MediaPlayer
+and the generated long.wav fixture to test pausing, seeking, stopping,
+switching tabs, natural completion and compact layouts. LocalTransfer
+also runs AutoTest against a generated local video and a missing URL on
+the loopback server. It covers the first visible result, skipped entries,
+serial transfers, cancelling and restarting with a saved queue, retry
+and library persistence.
+
+CombinedTest uses local metadata for filtering, tag editing, source
+matching and persistence. The optional live test requests public video
+metadata and opens a muted preview of a non-music video in WebView2.
+Check the captured player and playing frames in the scratch directory.
+LocalTransfer runs the Combined download and cancel workflow against
+a generated video served only on localhost. Launching Side A.exe with
+--combined selects the new tab for that session only.
+
+Run.ps1 checks the UI in an isolated library and cancels test browser
+navigation before it leaves the app. DownloadCheck uses a loopback server
+and generated test media to exercise the tools in the compiled build.
+LocalTransfer needs Python 3 on PATH. It builds a separate test copy that
+substitutes a generated local MP4 after link validation to check the entire
+Download MP3 button sequence. No test endpoint or URL override is included
+in the released program. The QA fixtures contain synthetic tones or silence.
+These tests do not establish live YouTube availability.
+
+CatalogTest uses the synthetic metadata in work\qa\catalog by default.
+The optional -Live switch checks public metadata only. It requests a
+YouTube oEmbed title, MusicBrainz recordings and performance credits.
+The live service may throttle or time out. Check the reported status.
+LocalTransfer checks both an ordinary download and a chosen recording
+and edition through the loopback fixture.
+
+SourcesTest injects a temporary HTTP handler into its own test process.
+It checks a real 10-second pause after HTTP 503, then shortens delays
+in memory for a persistent outage. It tests fallback metadata, filters,
+selected tags, recovery, cancellation and offline reuse after a restart.
+The optional -Live check queries iTunes and retrieves public video titles
+using yt-dlp in flat-playlist simulation mode. No audio is requested.
+
+The MusicBrainz client serializes uncached requests at least 1.15 seconds
+apart and backs off on temporary errors. The User-Agent includes SideA,
+its version and https://taciousgames.com/ as the project contact.
+MusicBrainz API   https://musicbrainz.org/doc/MusicBrainz_API
+Rate limiting   https://musicbrainz.org/doc/MusicBrainz_API/Rate_Limiting
+oEmbed format   https://oembed.com/
+Apple iTunes Search API   https://performance-partners.apple.com/search-api
+MusicBrainz service limits   https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit/

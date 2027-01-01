@@ -1,0 +1,41 @@
+# App builds, downloaded dependencies, past packages and scratch directories
+/outputs/
+/work/*
+!/work/src/
+!/work/Build notes.txt
+!/work/Quick start.txt
+!/work/qa/
+
+# Keep the test harnesses and synthetic fixtures, skip test runs and local captures.
+/work/qa/*
+!/work/qa/*.ps1
+!/work/qa/*Test.cs
+!/work/qa/Check.cs
+!/work/qa/DownloadCheck.cs
+!/work/qa/UI.cs
+!/work/qa/audio.m4a
+!/work/qa/long.wav
+!/work/qa/short.mp4
+!/work/qa/silent.mp4
+!/work/qa/catalog/
+/work/qa/catalog/*
+!/work/qa/catalog/*.json
+
+# Local profiles, media exports and development tools
+Library*.xml
+*.WebView2/
+Catalog cache/
+*.mp3
+*.exe
+*.dll
+*.zip
+*.log
+*.pdb
+*.user
+.env
+.env.*
+.vs/
+bin/
+obj/
+Thumbs.db
+Desktop.ini

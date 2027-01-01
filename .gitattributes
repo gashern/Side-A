@@ -1,0 +1,6 @@
+# Preserve the exact bytes of packaged assets and synthetic media fixtures.
+*.ico binary
+*.png binary
+*.m4a binary
+*.mp4 binary
+*.wav binary

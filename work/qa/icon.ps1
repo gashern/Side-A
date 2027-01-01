@@ -1,0 +1,30 @@
+Add-Type -AssemblyName System.Drawing
+$bmp=[Drawing.Bitmap]::new(256,256)
+$g=[Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode='AntiAlias'
+$bg=[Drawing.SolidBrush]::new([Drawing.Color]::FromArgb(254,97,56))
+$path=[Drawing.Drawing2D.GraphicsPath]::new()
+$path.AddArc(0,0,116,116,180,90)
+$path.AddArc(139,0,116,116,270,90)
+$path.AddArc(139,139,116,116,0,90)
+$path.AddArc(0,139,116,116,90,90)
+$path.CloseFigure()
+$g.FillPath($bg,$path)
+$pen=[Drawing.Pen]::new([Drawing.Color]::FromArgb(35,37,35),19)
+$pen.StartCap='Round'
+$pen.EndCap='Round'
+$i=0
+foreach($h in @(17,34,55,29,42,20)){
+ $x=52+30*$i
+ $g.DrawLine($pen,[int]$x,[int](136-$h*1.28),[int]$x,[int](119+$h*1.28))
+ $i++
+}
+$g.Dispose()
+$png=[IO.MemoryStream]::new()
+$bmp.Save($png,[Drawing.Imaging.ImageFormat]::Png)
+$bin=[IO.BinaryWriter]::new([IO.File]::Create("$PWD\work\src\SideA.ico"))
+$bin.Write([byte[]](0,0,1,0,1,0,0,0,0,0,1,0,32,0))
+$bin.Write([int]$png.Length)
+$bin.Write([int]22)
+$bin.Write($png.ToArray())
+$bin.Dispose()

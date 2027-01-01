@@ -1,0 +1,22 @@
+Side A 0.9.0   |   Media tools
+
+Side A runs the following unmodified, separately licensed executables as
+local programs. This is a personal Windows test package.
+
+yt-dlp.exe (2026.12.12)
+Project source and dependency credits   https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+Official release   https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+The core source is under the Unlicense. The standalone Windows build
+bundles additional software, including GPLv3+ components. See the
+project's licensing section, yt-dlp-LICENSE.txt and GPL-3.0.txt.
+
+FFmpeg and FFprobe 9.1, Windows essentials build by Gyan Doshi
+Release   https://github.com/GyanD/codexffmpeg/releases/tag/9.1
+Build information   https://www.gyan.dev/ffmpeg/builds/
+FFmpeg sources   https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+This build is under the GNU GPL v3 or later. See FFmpeg-README.txt
+and GPL-3.0.txt. FFmpeg includes the LAME MP3 encoder.
+
+The app does not change global tool settings. Keep the Tools folder with
+Side A.exe. The source package includes the versioned build script and
+the SHA-256 checksums for the program binaries.

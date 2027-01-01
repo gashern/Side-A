@@ -1,0 +1,165 @@
+{
+  "count": 6,
+  "recordings": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "title": "Waterline (Live)",
+      "disambiguation": "",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2001-01"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "title": "Waterline",
+      "disambiguation": "",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2002-01",
+      "releases": [
+        {
+          "id": "00000000-0000-4000-8000-000000000007",
+          "title": "Ocean Air",
+          "date": "2007-04",
+          "country": "US",
+          "status": "Official",
+          "release-group": {
+            "primary-type": "Album"
+          },
+          "media": [
+            {
+              "format": "CD",
+              "track": [
+                {
+                  "number": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000008",
+          "title": "Ocean Air Deluxe",
+          "date": "2008-04",
+          "country": "US",
+          "status": "Official",
+          "release-group": {
+            "primary-type": "Album"
+          },
+          "media": [
+            {
+              "format": "CD",
+              "track": [
+                {
+                  "number": 4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "title": "Waterline",
+      "disambiguation": "",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2003-01",
+      "releases": [
+        {
+          "id": "00000000-0000-4000-8000-000000000009",
+          "title": "Ocean Tour",
+          "date": "2009-04",
+          "country": "US",
+          "status": "Official",
+          "release-group": {
+            "primary-type": "Album"
+          },
+          "media": [
+            {
+              "format": "CD",
+              "track": [
+                {
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "title": "Waterline (Club mix)",
+      "disambiguation": "",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2004-01"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "title": "Waterline",
+      "disambiguation": "cover",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2005-01"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "title": "Waterline",
+      "disambiguation": "",
+      "artist-credit": [
+        {
+          "name": "Night Maps",
+          "artist": {
+            "id": "00000000-0000-4000-8000-000000000099"
+          }
+        }
+      ],
+      "score": 100,
+      "length": 180000,
+      "first-release-date": "2006-01"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "kind": "song",
+      "trackId": 10000,
+      "trackName": "Waterline",
+      "artistName": "Night Maps",
+      "collectionName": "Ocean",
+      "releaseDate": "2001-05-01T00:00:00Z",
+      "trackNumber": 4,
+      "trackTimeMillis": 185000,
+      "previewUrl": "unused-preview"
+    },
+    {
+      "kind": "song",
+      "trackId": 10001,
+      "trackName": "Waterline (Live at Red Pier)",
+      "artistName": "Night Maps",
+      "collectionName": "Ocean",
+      "releaseDate": "2001-05-01T00:00:00Z",
+      "trackNumber": 5,
+      "trackTimeMillis": 190000,
+      "previewUrl": "unused-preview"
+    },
+    {
+      "kind": "song",
+      "trackId": 10002,
+      "trackName": "Waterline (Live cover)",
+      "artistName": "Night Maps",
+      "collectionName": "Ocean",
+      "releaseDate": "2001-05-01T00:00:00Z",
+      "trackNumber": 6,
+      "trackTimeMillis": 195000,
+      "previewUrl": "unused-preview"
+    },
+    {
+      "kind": "song",
+      "trackId": 10003,
+      "trackName": "Waterline (Dance Remix)",
+      "artistName": "Night Maps",
+      "collectionName": "Ocean",
+      "releaseDate": "2001-05-01T00:00:00Z",
+      "trackNumber": 7,
+      "trackTimeMillis": 200000,
+      "previewUrl": "unused-preview"
+    },
+    {
+      "kind": "song",
+      "trackId": 10004,
+      "trackName": "Waterline (Acoustic)",
+      "artistName": "Night Maps",
+      "collectionName": "Ocean",
+      "releaseDate": "2001-05-01T00:00:00Z",
+      "trackNumber": 8,
+      "trackTimeMillis": 205000,
+      "previewUrl": "unused-preview"
+    }
+  ]
+}
